@@ -1,4 +1,4 @@
-This wiki should guide you on how to contribute to the project. 
+This wiki page should guide you on how to contribute to the project. 
 
 ## Check the roadmap
 
