@@ -1,5 +1,3 @@
-# Welcome to the Falcondale-SDK wiki!
-
 This wiki should guide you on how to contribute to the project. 
 
 ## Check the roadmap
